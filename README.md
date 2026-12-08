@@ -1,39 +1,36 @@
 # Arduino Breathalyzer
 
-## Project Overview
-An Arduino-based educational gas-sensing prototype assembled using robotics kit components. The project explores embedded systems, environmental sensing, visual feedback, and rapid mechanical prototyping.
+## Overview
+
+I built this Arduino-based breathalyzer prototype using components from a robotics kit. The project was an opportunity to experiment with gas sensors, microcontrollers, LCD displays, and hardware integration.
+
+The electronics are housed in a custom cardboard enclosure, making the prototype portable and keeping the individual components together.
 
 ## Hardware
+
 | Component | Purpose |
 |---|---|
-| Arduino UNO R4 WiFi (visually identified) | Microcontroller |
-| MQ-series gas sensor (likely MQ-3) | Environmental sensing |
-| 16x2 LCD | Numerical output and status messages |
+| Arduino UNO R4 WiFi | Microcontroller |
+| MQ-series gas sensor (likely MQ-3) | Gas detection |
+| 16x2 LCD | Displays readings and status messages |
 | Red LED | Visual indicator |
-| Breadboard and jumper wires | Circuit prototyping |
-| Apparent battery pack | Portable power |
-| Cardboard enclosure | Structural housing |
+| Breadboard and jumper wires | Circuit connections |
+| Battery pack | Portable power |
+| Cardboard enclosure | Electronics housing |
 
-## Conceptual Architecture
-```mermaid
-flowchart TD
- A[Environmental input] --> B[Gas sensor]
- B --> C[Arduino]
- C --> D[LCD display]
- C -.-> E[Possible LED indicator]
-```
-This is a reconstructed functional diagram, not a verified wiring schematic.
+## System Design
 
-## Mechanical Design
-The cardboard housing contains the electronics and dedicated openings for the LCD, sensor and LED. Tape and an acrylic base support the internal assembly.
+The Arduino processes input from the gas sensor and displays numerical readings and status messages on the LCD.
 
-## Prototype Photographs
+The enclosure was made by hand, with cutouts for the LCD, gas sensor, and LED. An acrylic base and tape were used to secure the internal components.
+
+## Project Photos
 
 ### Internal Electronics
 
 ![Internal electronics](./internal-electronics.jpg)
 
-### LCD Interface
+### LCD Display
 
 ![LCD interface](./lcd-output.jpg)
 
@@ -41,20 +38,34 @@ The cardboard housing contains the electronics and dedicated openings for the LC
 
 ![Sensor and enclosure](./sensor-enclosure.jpg)
 
+## Results
 
-## Observed Results
-Original photographs show numerical outputs of 115, 117 and 619, with different status messages for the lower and higher values. Measurement units, calibration and original thresholds are unknown. These are not validated BAC readings.
+The original prototype photographs show readings of 115, 117, and 619, along with different messages on the LCD.
 
-## Firmware Reconstruction
-`display_demo.ino` is a new, untested display-only demonstration using the photographed numerical values as fixed example data. It is not the original firmware and does not measure alcohol or classify sobriety lol.
+The original calibration, measurement units, and thresholds are no longer available, so these numbers should not be interpreted as BAC readings.
+
+## Firmware
+
+The original Arduino sketch is no longer available. The included `display_demo.ino` file is an untested reconstruction of the LCD interface using fixed values from the original project photographs.
+
+It demonstrates the display interface rather than performing actual gas measurements.
 
 ## Future Improvements
-- Purpose-designed enclosure and improved cable management.
-- Neutral sensor-output labels and data logging.
-- Investigation of signal stability and repeatability.
 
-## Technical Areas
-Embedded systems, sensor integration, electronic prototyping, human-machine interfaces, mechanical prototyping.
+- Design a 3D-printed enclosure.
+- Improve internal wiring and cable management.
+- Add sensor data logging.
+- Evaluate the stability and consistency of sensor readings.
 
-## Limitations
-Educational proof of concept only. Not a certified breathalyzer and cannot determine sobriety, blood alcohol concentration or fitness to drive. Documentation reconstructed from photographs; original firmware and wiring are unavailable.
+## Skills Explored
+
+- Arduino programming
+- Embedded systems
+- Sensor integration
+- Circuit prototyping
+- Hardware interfaces
+- Mechanical design
+
+## Disclaimer
+
+This project was built for educational purposes. It is not a calibrated or certified breathalyzer and cannot determine blood alcohol concentration, sobriety, or fitness to drive.
