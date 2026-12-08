@@ -4,7 +4,7 @@
 
 I designed and built a custom wireless Arduino-based handheld controller to operate a four-wheel robotic rover equipped with a mechanical claw.
 
-The system uses two Arduino boards: one to process inputs from the handheld controller and another to control the rover. Communication between the two boards is handled by nRF24L01+ 2.4 GHz radio transceivers.
+The system uses two Arduino boards: one to process inputs from the handheld controller and another to control the rover. A wireless communication interface connects the two microcontrollers, enabling remote operation.
 
 Through this project, I gained hands-on experience with embedded systems, wireless communication, robotics, and mechanical design.
 
@@ -14,7 +14,7 @@ Through this project, I gained hands-on experience with embedded systems, wirele
 |---|---|
 | Arduino UNO R4 WiFi | Controller-side input processing |
 | Secondary Arduino | Rover-side command processing |
-| nRF24L01+ RF transceivers (×2) | Wireless communication |
+| Wireless communication interface | Command transmission |
 | Two-axis analog joystick | Directional control |
 | Four push buttons | Additional control inputs |
 | Motor driver | Motor control |
@@ -29,26 +29,26 @@ Through this project, I gained hands-on experience with embedded systems, wirele
 
 ## System Design
 
-I separated the system into two main components: the handheld controller and the robotic rover, each operating with its own Arduino and radio transceiver.
+I separated the system into two main components: the handheld controller and the robotic rover, each operating with its own Arduino microcontroller.
 
-The controller reads inputs from the joystick and push buttons before sending commands wirelessly to the rover. The rover's Arduino receives these commands and controls the drivetrain through a motor driver.
+The controller reads inputs from the joystick and push buttons before sending commands wirelessly to the rover. The rover's Arduino receives these commands and controls the drivetrain through its motor control system.
 
 ```mermaid
 flowchart TD
     A[Analog Joystick] --> C[Controller Arduino]
     B[Push Buttons] --> C
-    C --> D[nRF24L01+ Transceiver]
-    D -. Wireless Communication .-> E[nRF24L01+ Transceiver]
+    C --> D[Wireless Transmitter]
+    D -. Wireless Communication .-> E[Wireless Receiver]
     E --> F[Rover Arduino]
-    F --> G[Motor Driver]
+    F --> G[Motor Control]
     G --> H[Four-Wheel Drivetrain]
 ```
 
 ## Wireless Communication
 
-The two Arduino boards communicate using nRF24L01+ radio transceivers operating in the 2.4 GHz frequency band.
+The communication interface enables the controller to transmit commands to the rover without a physical connection.
 
-This allows the controller to send commands directly to the rover without a physical connection or external Wi-Fi network.
+Separating the controller and rover into independent microcontroller systems provides a modular architecture that separates user input processing from robotic actuation.
 
 ## Controller Design
 
@@ -67,7 +67,7 @@ The rover features:
 - Cross-braced metal chassis
 - Front-mounted mechanical claw
 - Dedicated Arduino control board
-- Wireless radio transceiver
+- Wireless communication interface
 
 The modular chassis allowed me to mount the electronics and mechanical components together while leaving room for future modifications.
 
@@ -75,31 +75,35 @@ The modular chassis allowed me to mount the electronics and mechanical component
 
 ### Handheld Controller
 
+![Handheld Controller](./controller-front.jpg)
 
 ### Controller Electronics
 
+![Controller Electronics](./controller-electronics.jpg)
 
 ### Rover Chassis
 
+![Rover Chassis](./rover-chassis.jpg)
 
 ### Integrated Controller and Rover
 
+![Integrated Controller and Rover](./controller-rover.jpg)
 
 ## Testing and Results
 
-The completed controller successfully communicated with the rover wirelessly, allowing me to control its movement from the handheld device.
+The completed controller successfully communicated with the rover, allowing me to control its movement from the handheld device.
 
 The project brought together analog and digital inputs, wireless communication, and motor control in a single working robotic system.
 
-Using separate Arduino boards and power supplies allowed the controller and rover to operate independently without a wired connection.
+Using separate Arduino boards allowed the controller and rover to operate independently while maintaining communication.
 
 ## Firmware
 
-The controller firmware reads joystick and button inputs and converts them into commands that are transmitted to the rover.
+The controller-side firmware handles physical input processing and command transmission.
 
-The rover firmware receives these commands, processes them, and updates the motor outputs accordingly.
+The rover-side firmware handles incoming commands and motor control.
 
-Separating the firmware between the two boards made the system easier to organize, test, and modify.
+Separating these responsibilities between two microcontrollers creates a modular control architecture.
 
 ## Future Improvements
 
@@ -108,7 +112,7 @@ If I were to revisit this project, I would focus on:
 - Adding proportional motor speed control.
 - Improving joystick responsiveness.
 - Reducing wireless communication latency.
-- Adding automatic stopping if the radio connection is lost.
+- Adding automatic stopping if the connection is lost.
 - Designing a custom 3D-printed controller enclosure.
 - Adding battery and connection status indicators.
 - Expanding mechanical claw functionality.
@@ -119,7 +123,7 @@ If I were to revisit this project, I would focus on:
 - Arduino programming
 - C/C++
 - Embedded systems
-- RF wireless communication
+- Wireless communication
 - Microcontroller communication
 - Analog and digital input processing
 - Motor control
