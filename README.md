@@ -31,15 +31,15 @@ The cardboard housing contains the electronics and dedicated openings for the LC
 
 ### Internal Electronics
 
-![Internal electronics](https://github.com/naavivp-sys/Vivaan_Pande_Robotics_Portfolio/blob/main/IMG_0643.jpg?raw=true)
+![Internal electronics](./internal-electronics.jpg)
 
 ### LCD Interface
 
-![LCD interface](https://github.com/naavivp-sys/Vivaan_Pande_Robotics_Portfolio/blob/main/IMG_0647.jpg?raw=true)
+![LCD interface](./lcd-output.jpg)
 
 ### Sensor and Enclosure
 
-![Sensor and enclosure](https://github.com/naavivp-sys/Vivaan_Pande_Robotics_Portfolio/blob/main/IMG_0644.jpg?raw=true)
+![Sensor and enclosure](./sensor-enclosure.jpg)
 
 
 ## Observed Results
