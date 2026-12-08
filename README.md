@@ -46,7 +46,7 @@ The cardboard housing contains the electronics and dedicated openings for the LC
 Original photographs show numerical outputs of 115, 117 and 619, with different status messages for the lower and higher values. Measurement units, calibration and original thresholds are unknown. These are not validated BAC readings.
 
 ## Firmware Reconstruction
-`display_demo.ino` is a new, untested display-only demonstration using the photographed numerical values as fixed example data. It is not the original firmware and does not measure alcohol or classify sobriety.
+`display_demo.ino` is a new, untested display-only demonstration using the photographed numerical values as fixed example data. It is not the original firmware and does not measure alcohol or classify sobriety lol.
 
 ## Future Improvements
 - Purpose-designed enclosure and improved cable management.
