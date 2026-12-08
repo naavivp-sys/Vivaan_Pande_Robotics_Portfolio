@@ -96,7 +96,3 @@ If I were to revisit this project, I would focus on:
 - Mechanical prototyping
 - Hardware-software integration
 - Prototype testing
-
-## Disclaimer
-
-This project was built for educational purposes. Although the prototype successfully detected alcohol vapor, it is not a calibrated or certified breathalyzer and should not be used to determine blood alcohol concentration, sobriety, or fitness to drive.
