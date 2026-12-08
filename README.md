@@ -28,11 +28,14 @@ This is a reconstructed functional diagram, not a verified wiring schematic.
 The cardboard housing contains the electronics and dedicated openings for the LCD, sensor and LED. Tape and an acrylic base support the internal assembly.
 
 ## Prototype Photographs
-![Internal electronics](images/internal-electronics.jpg)
 
-![LCD interface](images/lcd-output.jpg)
 
-![Sensor and enclosure](images/sensor-enclosure.jpg)
+
+
+
+
+
+
 
 ## Observed Results
 Original photographs show numerical outputs of 115, 117 and 619, with different status messages for the lower and higher values. Measurement units, calibration and original thresholds are unknown. These are not validated BAC readings.
