@@ -1,144 +1,63 @@
-# Vivaan Pande | Engineering & Robotics Portfolio
-
-### iSTEM@Stevens Application Portfolio
+# Vivaan Pande — Engineering & Robotics Portfolio
 
 ## About Me
 
-I am interested in mechanical engineering, robotics, embedded systems, automotive technology, and mechatronics.
+Hi! I'm interested in mechanical engineering, robotics, automotive technology, and understanding how things work.
 
-My engineering projects have allowed me to explore how mechanical, electrical, and computational systems work together to solve problems. Through independent prototyping, competitive robotics, and academic research, I have developed hands-on experience with engineering design, hardware integration, and technical problem-solving.
+I enjoy building physical systems, experimenting with electronics, and exploring how mechanical design and programming can work together. This repository contains some of the projects I've worked on, ranging from independent Arduino builds to competition robotics and automotive engineering research.
 
-This portfolio contains a collection of my completed engineering projects and research.
+## My Projects
 
-## Project Portfolio
+### VEX Override Competition Robot
 
-| Project | Engineering Focus | Documentation |
-|---|---|---|
-| VEX Override Competition Robot | Mechanical design and competition robotics | [View Project](./VEX-Override-Bot/) |
-| Road-Preview Suspension Research | Automotive engineering and predictive control | [View Research](./Road-Preview-Research/) |
-| Arduino Rover Controller | Embedded systems and wireless robotic control | [View Project](./arduino-rover/) |
-| Arduino Breathalyzer | Sensor integration and electronic prototyping | [View Project](./Arduino-breathalyzer/) |
-| ELEGOO Smart Robot Car V4.0 | Robotic assembly and hardware integration | [View Project](./ELEGOO-robot/) |
+![VEX Robotics](./vex-competition.jpg)
 
----
+I worked with my robotics team to develop and rebuild our competition robot throughout the season. My main contribution was building the lift mechanism, along with developing the claw alongside another builder.
 
-## 01. VEX Override Competition Robot
+[View Project](./VEX-Override-Bot/) | [Demonstration Video](./vex-mechanism.mp4)
 
-[View complete project](./VEX-Override-Bot/)
+### Road-Preview Suspension Research
 
-![VEX competition robotics](./vex-competition.jpg)
+I researched how technologies such as LiDAR, stereo vision, and predictive control could improve active vehicle suspension systems. I was particularly interested in the balance between vehicle performance and real-world engineering limitations.
 
-I contributed to the development of a VEX V5 competition robot through multiple design iterations and rebuilds.
+[View Research](./Road-Preview-Research/) | [Full Research Paper](./Road-Preview-Research/research-paper.md)
 
-My primary individual contribution was designing and constructing the lift mechanism. I also collaborated with another builder to develop the claw mechanism.
+### Arduino Rover Controller
 
-**Engineering focus:** Mechanical design, power transmission, structural integration, iterative development, and collaborative engineering.
+![Arduino Rover](./controller-rover.jpg)
 
-[View mechanical demonstration video](./vex-mechanism.mp4)
+I built a custom handheld controller that communicated with a separate Arduino-powered robotic rover, combining electronics, programming, and mechanical design.
 
----
+[View Project](./arduino-rover/)
 
-## 02. Road-Preview Sensing for Active Vehicle Suspension
+### Arduino Breathalyzer
 
-[View research overview](./Road-Preview-Research/)
+![Arduino Breathalyzer](./sensor-enclosure.jpg)
 
-I conducted a literature-based research project investigating how road-preview sensing and predictive control can improve active automotive suspension performance.
+I built a portable alcohol-vapor detection prototype using an Arduino, gas sensor, and LCD, all integrated into a handmade enclosure.
 
-My research examines LiDAR, stereo vision, sensor fusion, feedforward control, and Model Predictive Control, alongside the practical challenges of implementing these technologies.
+[View Project](./Arduino-breathalyzer/)
 
-**Engineering focus:** Vehicle dynamics, automotive engineering, control systems, and predictive sensing.
+### ELEGOO Smart Robot Car
 
-[Read the complete research paper](./Road-Preview-Research/research-paper.md)
+![ELEGOO Robot](./elegoo-front.jpg)
 
----
+I assembled and operated an ELEGOO robotic vehicle to gain hands-on experience with robotic hardware, sensors, and wireless control.
 
-## 03. Arduino Rover Controller
+[View Project](./ELEGOO-robot/)
 
-[View complete project](./arduino-rover/)
+## Technical Experience
 
-![Arduino rover controller](./controller-rover.jpg)
-
-I designed and built an Arduino-based handheld controller to operate a four-wheel robotic rover equipped with a mechanical claw.
-
-The system utilizes two independent Arduino microcontrollers, separating controller input processing from robotic operation.
-
-**Engineering focus:** Embedded systems, wireless communication, robotic control, and human-machine interfaces.
-
----
-
-## 04. Arduino Breathalyzer
-
-[View complete project](./Arduino-breathalyzer/)
-
-![Arduino breathalyzer](./sensor-enclosure.jpg)
-
-I developed a functional Arduino-based alcohol-vapor detection prototype using a gas sensor, LCD, and custom handheld enclosure.
-
-The prototype responded to alcohol vapor during testing and displayed changes in sensor readings in real time.
-
-**Engineering focus:** Sensor integration, microcontroller programming, electronic prototyping, and hardware-software integration.
-
-The device is an educational prototype, not a calibrated breathalyzer.
-
----
-
-## 05. ELEGOO Smart Robot Car V4.0
-
-[View complete project](./ELEGOO-robot/)
-
-![ELEGOO robotic vehicle](./elegoo-front.jpg)
-
-I assembled and operated an Arduino-based robotic vehicle using the ELEGOO Smart Robot Car V4.0 educational robotics kit.
-
-I controlled the completed vehicle through the ELEGOO mobile application, gaining practical experience with robotic assembly and hardware integration.
-
-**Engineering focus:** Robotic mobility, sensor integration, motor control, and mechanical assembly.
-
----
-
-## Technical Skills
-
-### Mechanical Engineering
-- Mechanical design and assembly
-- Lift and claw mechanisms
-- Gears, chains, and power transmission
-- Structural integration
-- Iterative prototyping
-
-### Electrical and Embedded Systems
-- Arduino microcontrollers
-- C/C++ programming
-- Analog and digital inputs
-- Electronic circuit prototyping
-- Sensor integration
+- Arduino and C/C++
+- Mechanical design and prototyping
+- Competition robotics
+- Embedded systems
+- Electronic circuit assembly
 - Wireless communication
+- Engineering research
 
-### Robotics and Control Systems
-- Robotic drivetrains
-- Motor control
-- Human-machine interfaces
-- Distributed microcontroller systems
-- Predictive control concepts
+## Looking Ahead
 
-### Research and Engineering Development
-- Academic literature review
-- Technical documentation
-- Engineering feasibility analysis
-- Automotive suspension technologies
-- Collaborative problem-solving
+I want to continue exploring mechanical engineering, particularly automotive systems, robotics, and mechatronics.
 
-## Engineering Interests
-
-- Mechanical engineering
-- Automotive engineering
-- Robotics and automation
-- Mechatronics
-- Embedded control systems
-- Intelligent vehicle technologies
-- Product development and innovation
-
-## Portfolio Documentation
-
-Each project directory contains technical documentation, supporting photographs, research materials, or demonstration media where available.
-
-This portfolio reflects my experience with engineering design, practical prototyping, research, and collaborative development, as well as my interest in continuing to develop innovative engineering solutions.
+I'm interested in taking what I've learned through these projects and applying it to more complex engineering problems.
