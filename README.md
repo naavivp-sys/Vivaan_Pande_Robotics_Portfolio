@@ -47,7 +47,7 @@ Inspired by the tedious process of sorting screws in VEX robotics, I began desig
 
 I have designed the initial rotational gear mechanism and am currently developing a spiral sorting system for bulk screw separation.
 
-[View Project](./Mechanical-Screw-Sorter/) | [Onshape CAD Model](https://cad.onshape.com/documents/2f0523a3cb02a07479582aad/w/68cb51ad0d1dd1a211479048/e/1da6fc5c84525c739c503ca6)
+[View Project](./mechanical-screw-sorter/) | [Onshape CAD Model](https://cad.onshape.com/documents/2f0523a3cb02a07479582aad/w/68cb51ad0d1dd1a211479048/e/1da6fc5c84525c739c503ca6)
 
 
 ### ELEGOO Smart Robot Car
