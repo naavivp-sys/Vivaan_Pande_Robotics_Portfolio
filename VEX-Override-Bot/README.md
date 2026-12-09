@@ -36,6 +36,7 @@ The vertical tower supports the game-object handling and scoring mechanisms.
 ## Demonstration
 
 [View mechanical demonstration video](../vex-mechanism.mp4)
+at https://youtube.com/shorts/1AX-APtL5iM?feature=share
 
 ## Technical Skills
 
