@@ -16,6 +16,7 @@ I worked with my robotics team to develop and rebuild our competition robot thro
 
 [View Project](./VEX-Override-Bot/) | [Demonstration Video](./vex-mechanism.mp4)
 
+
 ### Road-Preview Suspension Research
 
 I researched how technologies such as LiDAR, stereo vision, and predictive control could improve active vehicle suspension systems. I was particularly interested in the balance between vehicle performance and real-world engineering limitations.
@@ -37,6 +38,17 @@ I built a custom handheld controller that communicated with a separate Arduino-p
 I built a portable alcohol-vapor detection prototype using an Arduino, gas sensor, and LCD, all integrated into a handmade enclosure.
 
 [View Project](./Arduino-breathalyzer/)
+
+### Mechanical Screw Sorter — Work in Progress
+
+![Screw Sorter CAD](./screw-sorter-gears.png)
+
+Inspired by the tedious process of sorting screws in VEX robotics, I began designing a battery-free, 3D-printable mechanical screw sorter in Onshape.
+
+I have designed the initial rotational gear mechanism and am currently developing a spiral sorting system for bulk screw separation.
+
+[View Project](./Mechanical-Screw-Sorter/) | [Onshape CAD Model](https://cad.onshape.com/documents/2f0523a3cb02a07479582aad/w/68cb51ad0d1dd1a211479048/e/1da6fc5c84525c739c503ca6)
+
 
 ### ELEGOO Smart Robot Car
 
