@@ -75,19 +75,19 @@ The modular chassis allowed me to mount the electronics and mechanical component
 
 ### Handheld Controller
 
-![Handheld Controller](./controller-front.jpg)
+![Handheld Controller](../controller-front.jpg)
 
 ### Controller Electronics
 
-![Controller Electronics](./controller-electronics.jpg)
+![Controller Electronics](../controller-electronics.jpg)
 
 ### Rover Chassis
 
-![Rover Chassis](./rover-chassis.jpg)
+![Rover Chassis](../rover-chassis.jpg)
 
 ### Integrated Controller and Rover
 
-![Integrated Controller and Rover](./controller-rover.jpg)
+![Integrated Controller and Rover](../controller-rover.jpg)
 
 ## Testing and Results
 
