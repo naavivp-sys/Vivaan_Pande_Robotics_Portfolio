@@ -51,15 +51,15 @@ Working with the kit helped me understand how the individual mechanical and elec
 
 ### Front View
 
-![Front view](./elegoo-front.jpg)
+![Front view](../elegoo-front.jpg)
 
 ### Side View
 
-![Side view](./elegoo-side.jpg)
+![Side view](../elegoo-side.jpg)
 
 ### Electronics
 
-![Electronics](./elegoo-electronics.jpg)
+![Electronics](../elegoo-electronics.jpg)
 
 ## Testing and Results
 
