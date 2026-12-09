@@ -43,15 +43,15 @@ I used an acrylic base and mounting tape to secure the electronics inside the en
 
 ### Internal Electronics
 
-![Internal electronics](./internal-electronics.jpg)
+![Internal electronics](../internal-electronics.jpg)
 
 ### LCD Display
 
-![LCD interface](./lcd-output.jpg)
+![LCD interface](../lcd-output.jpg)
 
 ### Sensor and Enclosure
 
-![Sensor and enclosure](./sensor-enclosure.jpg)
+![Sensor and enclosure](../sensor-enclosure.jpg)
 
 ## Testing and Results
 
